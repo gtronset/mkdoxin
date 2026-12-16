@@ -3,7 +3,7 @@ black>=22.8.0
 flake8
 isort>=5.10.1
 mypy>=0.971
-reorder-python-imports>=3.8.2
+reorder-python-imports>=3.19.0
 types-termcolor>=1.1.5
 types-Markdown>=3.4.1
 types-PyYAML>=6.0.11
